@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "NBT24A5367.co.roadwiz.tones.truckin",
+        "paths": [
+          "/navigate/*"
+        ]
+      }
+    ]
+  }
+}

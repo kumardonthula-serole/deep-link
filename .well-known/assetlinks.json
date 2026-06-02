@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "co.roadwiz.tones.truckin",
+      "sha256_cert_fingerprints": [
+        "D7:3A:C3:6C:F3:57:31:A5:55:8D:32:12:7B:00:F0:E0:F0:33:8F:19:57:99:B6:AC:CD:13:F1:C3:A1:DB:A4:D4",
+        "95:EE:8C:D9:6E:68:D4:D8:F3:46:72:D2:EF:4A:F8:90:78:4D:DE:FD:EB:2F:55:5B:3E:9C:2F:F6:C8:8E:56:C5"
+      ]
+    }
+  }
+]
